@@ -1,4 +1,4 @@
-# AMK Racing Kit Configuration - Zips Racing 2025
+# AMK Racing Kit Configuration - Zips Racing ZR25
 Project configuration and documentation for the AMK racing kit. This project mainly customizes the CAN interface, switching it to use the free CAN configuration with torque setpoints rather than speed setpoints. Outside this there isn't much different between this and the template projects (CAN ID, derating values, etc.).
 
 ## CAN IDs
