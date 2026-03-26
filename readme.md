@@ -1,7 +1,9 @@
-# AMK Racing Kit Configuration - Zips Racing ZR25
+# AMK Racing Kit Configuration - Zips Racing ZR26
+
 Project configuration and documentation for the AMK racing kit. This project mainly customizes the CAN interface, switching it to use the free CAN configuration with torque setpoints rather than speed setpoints. Outside this there isn't much different between this and the template projects (CAN ID, derating values, etc.).
 
 ## CAN IDs
+
 Each inverter uses the same CAN configuration, but with different message message IDs. The configuration described below is the generic configuration, each ID is given as an offset from the node's base ID (Ex base 0x200 + offset 0x300 => 0x500).
 
 | Inverter    | Base ID |
